@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="How Digital Mirror handles your data — local-only processing, no uploads, no tracking." />
+  <title>Privacy — Digital Mirror</title>
+
+  <link rel="stylesheet" href="css/common.css" />
+  <link rel="stylesheet" href="css/privacy.css" />
+</head>
+
+<body>
+
+  <header id="header" class="site-header">
+    <div class="container">
+      <nav class="nav" aria-label="Main navigation">
+        <a class="brand" href="home.html" aria-label="Digital Mirror Home">
+          <span class="brand-mark" aria-hidden="true">DM</span>
+          <span class="brand-name">Digital Mirror</span>
+        </a>
+
+        <ul class="nav-links" aria-label="Primary navigation">
+          <li><a href="home.html">Home</a></li>
+          <li><a href="analyze.html">Analyze</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <button class="nav-toggle" type="button" aria-label="Toggle menu">☰</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page">
+    <div class="container">
+
+      <header class="page-head">
+        <h1>Privacy</h1>
+        <p class="muted">
+          Digital Mirror is designed to work locally in your browser.
+          Your browsing history file is processed on your device and is not uploaded to any server.
+        </p>
+        <p class="last-updated">Last updated: March 2026</p>
+      </header>
+
+      <section class="card">
+        <h2>1) What this app does</h2>
+        <p>
+          Digital Mirror helps you understand your browsing habits by analyzing a file you choose to upload
+          (CSV or JSON) and showing charts such as top websites, activity times, and categories.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>2) What data we collect</h2>
+        <p><strong>We do not collect personal data.</strong></p>
+        <ul>
+          <li>No accounts, no login, and no registration.</li>
+          <li>No data is uploaded to a server.</li>
+          <li>No database is used.</li>
+        </ul>
+        <p class="note">
+          The file you upload is read temporarily in your browser memory only to produce the charts.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>3) What data we process (locally)</h2>
+        <p>
+          The app may read fields from your history file such as:
+        </p>
+        <ul>
+          <li>Website URL / domain</li>
+          <li>Page title (if included in your file)</li>
+          <li>Date and time (if included in your file)</li>
+          <li>Visit count (if included in your file)</li>
+        </ul>
+        <p class="note">
+          You can remove or edit sensitive parts of the file before uploading if you want.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>4) Storage</h2>
+        <p>
+          By default, Digital Mirror does not store your uploaded file.
+          When you refresh or close the page, the data is cleared.
+        </p>
+        <ul>
+          <li>We do not store your browsing history on any server.</li>
+          <li>We do not save a copy of your uploaded file.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>5) Cookies & tracking</h2>
+        <p><strong>We do not use tracking cookies.</strong></p>
+        <ul>
+          <li>No analytics tools (like Google Analytics).</li>
+          <li>No ads, no trackers.</li>
+        </ul>
+        <p class="note">
+          If your browser uses its own cookies for normal browsing, that is separate from this app.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>6) Third-party services</h2>
+        <p>
+          Digital Mirror does not send your history file to any third-party service.
+        </p>
+        <ul>
+          <li>Charts are generated locally using Chart.js in your browser.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>7) Your choices</h2>
+        <ul>
+          <li>You choose the file. Nothing happens unless you upload it.</li>
+          <li>You can use an edited file (remove URLs or titles) if you want.</li>
+          <li>You can close the page anytime to clear the session.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>8) Contact</h2>
+        <p>
+          This is a graduation project. If you have questions, you can contact:
+        </p>
+        <div class="contact-box">
+          <p><strong>Name:</strong> Weam Mahjoub</p>
+          <p><strong>Project:</strong> Digital Mirror</p>
+          <p class="muted">You can put your real email here if you want (optional).</p>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Footer (links only) -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-grid">
+        <div>
+          <h4>Links</h4>
+          <ul class="footer-links">
+            <li><a href="home.html">Home</a></li>
+            <li><a href="analyze.html">Analyze</a></li>
+            <li><a href="privacy.html">Privacy</a></li>
+            <li><a href="terms.html">Terms</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Help</h4>
+          <ul class="footer-links">
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">© Graduation Project · Digital Mirror · Weam Mahjoub [2022230514] · 2026</div>
+    </div>
+  </footer>
+
+  <script src="js/common.js"></script>
+</body>
+</html>

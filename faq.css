@@ -1,0 +1,152 @@
+/* faq.css — dark theme */
+
+.page {
+  padding: 2rem 0 3.5rem;
+}
+
+.page-head {
+  text-align: center;
+  margin-bottom: 1.6rem;
+}
+
+.page-head h1 {
+  font-size: clamp(1.85rem, 4vw, 2.35rem);
+  letter-spacing: -0.02em;
+  margin-bottom: 0.55rem;
+  color: var(--text);
+}
+
+.page-head .muted {
+  color: var(--muted);
+  max-width: 70ch;
+  margin: 0 auto;
+}
+
+.chips {
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 1.3rem 0 1.6rem;
+}
+
+.chip {
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.05);
+  color: rgba(255, 255, 255, 0.88);
+  font-weight: 800;
+  border-radius: 999px;
+  padding: 0.55rem 0.9rem;
+  cursor: pointer;
+  transition: transform 0.15s ease, background 0.15s ease, border-color 0.15s ease;
+  font: inherit;
+}
+
+.chip:hover {
+  transform: translateY(-1px);
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.chip.is-active {
+  background: rgba(124, 92, 255, 0.2);
+  border-color: rgba(124, 92, 255, 0.4);
+  color: var(--text);
+}
+
+.faq {
+  display: grid;
+  gap: 0.8rem;
+}
+
+.faq-item {
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+}
+
+.faq-q {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 1.1rem;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+  color: var(--text);
+  font: inherit;
+  font-weight: 850;
+  font-size: 1rem;
+}
+
+.faq-icon {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.06);
+  font-weight: 900;
+  color: var(--accent-2);
+  flex-shrink: 0;
+  transition: transform 0.2s ease;
+}
+
+.faq-q[aria-expanded="true"] .faq-icon {
+  transform: rotate(45deg);
+}
+
+.faq-a {
+  padding: 0 1.1rem 1rem;
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.faq-a p {
+  margin-top: 0.2rem;
+  color: inherit;
+}
+
+.faq-a ul {
+  margin: 0.4rem 0 0 1.2rem;
+  color: inherit;
+}
+
+.faq-a a {
+  color: var(--accent-2);
+  font-weight: 750;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.faq-a a:hover {
+  color: #5ae8c0;
+}
+
+.help-card {
+  margin-top: 1.6rem;
+  border: 1px solid var(--border);
+  background: rgba(124, 92, 255, 0.1);
+  border-radius: var(--radius);
+  padding: 1.35rem;
+  text-align: center;
+}
+
+.help-card h2 {
+  color: var(--text);
+  margin-bottom: 0.35rem;
+}
+
+.help-cta {
+  margin-top: 0.85rem;
+}
+
+@media (max-width: 768px) {
+  .page {
+    padding: 1.75rem 0 3rem;
+  }
+}

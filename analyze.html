@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Upload a CSV or JSON browsing history export and view charts — all analysis runs locally in your browser." />
+  <title>Analyze — Digital Mirror</title>
+
+  <link rel="stylesheet" href="css/common.css" />
+  <link rel="stylesheet" href="css/analyze.css" />
+</head>
+
+<body>
+
+  <header id="header" class="site-header">
+    <div class="container">
+      <nav class="nav" aria-label="Main navigation">
+        <a class="brand" href="home.html" aria-label="Digital Mirror Home">
+          <span class="brand-mark" aria-hidden="true">DM</span>
+          <span class="brand-name">Digital Mirror</span>
+        </a>
+
+        <ul class="nav-links" aria-label="Primary navigation">
+          <li><a href="home.html">Home</a></li>
+          <li><a href="analyze.html">Analyze</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <button class="nav-toggle" type="button" aria-label="Toggle menu">☰</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="page-head">
+      <div class="container">
+        <h1>Analyze your browsing data</h1>
+        <p class="muted">Upload a CSV/JSON history file. Everything runs locally in your browser.</p>
+      </div>
+    </section>
+
+    <section class="container">
+      <div class="upload-card card" id="uploadArea">
+        <div class="upload-inner" id="uploadContent">
+          <div class="upload-icon" aria-hidden="true">⬆</div>
+          <h2>Drop your file here</h2>
+          <p class="muted">Supported formats: CSV, JSON</p>
+          <div class="upload-actions">
+            <button type="button" class="btn btn-primary" id="browseBtn">Browse file</button>
+            <a class="btn btn-ghost" href="privacy.html">Privacy</a>
+          </div>
+          <div class="upload-note">No upload. Your file stays on your device.</div>
+        </div>
+        <input type="file" id="fileInput" accept=".csv,.json" hidden />
+      </div>
+    </section>
+
+    <!-- Results Section (hidden until file is processed) -->
+    <section class="results-section" id="resultsSection" style="display:none;">
+      <div class="container">
+
+        <header class="results-head">
+          <h2>Your results</h2>
+          <p class="muted">Charts and insights from the uploaded file.</p>
+        </header>
+
+        <div class="results-grid">
+          <div class="result-card">
+            <h3>Most Visited Sites</h3>
+            <div class="chart-container">
+              <canvas id="topSitesChart"></canvas>
+            </div>
+          </div>
+
+          <div class="result-card">
+            <h3>Time Distribution</h3>
+            <div class="chart-container">
+              <canvas id="timeChart"></canvas>
+            </div>
+          </div>
+
+          <div class="result-card">
+            <h3>Activity Categories</h3>
+            <div class="chart-container">
+              <canvas id="categoriesChart"></canvas>
+            </div>
+          </div>
+
+          <div class="result-card">
+            <h3>Weekly Pattern</h3>
+            <div class="chart-container">
+              <canvas id="weeklyChart"></canvas>
+            </div>
+          </div>
+        </div>
+
+        <div class="recommendations">
+          <h3>Personalized Recommendations</h3>
+          <div id="recommendationsList"></div>
+        </div>
+
+        <div class="action-buttons">
+          <button type="button" class="btn btn-ghost" id="analyzeAgainBtn">Analyze another file</button>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-grid">
+        <div>
+          <h4>Links</h4>
+          <ul class="footer-links">
+            <li><a href="home.html">Home</a></li>
+            <li><a href="analyze.html">Analyze</a></li>
+            <li><a href="privacy.html">Privacy</a></li>
+            <li><a href="terms.html">Terms</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Help</h4>
+          <ul class="footer-links">
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">© Graduation Project · Digital Mirror · Weam Mahjoub [2022230514] · 2026</div>
+    </div>
+  </footer>
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <!-- JS -->
+  <script src="js/common.js"></script>
+  <script src="js/analyze.js"></script>
+</body>
+</html>

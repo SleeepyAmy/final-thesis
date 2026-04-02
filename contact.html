@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact the Digital Mirror project team — questions about formats, privacy, or analysis." />
+  <title>Contact — Digital Mirror</title>
+
+  <link rel="stylesheet" href="css/common.css" />
+  <link rel="stylesheet" href="css/contact.css" />
+</head>
+
+<body>
+
+  <header id="header" class="site-header">
+    <div class="container">
+      <nav class="nav" aria-label="Main navigation">
+        <a class="brand" href="home.html" aria-label="Digital Mirror Home">
+          <span class="brand-mark" aria-hidden="true">DM</span>
+          <span class="brand-name">Digital Mirror</span>
+        </a>
+
+        <ul class="nav-links" aria-label="Primary navigation">
+          <li><a href="home.html">Home</a></li>
+          <li><a href="analyze.html">Analyze</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <button class="nav-toggle" type="button" aria-label="Toggle menu">☰</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page">
+    <div class="container">
+
+      <header class="page-head">
+        <h1>Contact</h1>
+        <p class="muted">
+          If you have a question about your file format, privacy, or the analysis results, send a message.
+        </p>
+      </header>
+
+      <section class="contact-grid">
+
+        <!-- Info card -->
+        <div class="card">
+          <h2>Get in touch</h2>
+          <p class="muted">
+            This is a student graduation project. Please keep messages clear and short.
+          </p>
+
+          <div class="info-list">
+            <div class="info-row">
+              <span class="info-label">Email</span>
+              <span class="info-value">support@digitalmirror.com</span>
+            </div>
+
+            <div class="info-row">
+              <span class="info-label">Response time</span>
+              <span class="info-value">Within 24–48 hours</span>
+            </div>
+
+            <div class="info-row">
+              <span class="info-label">Tip</span>
+              <span class="info-value">Mention if your file is CSV or JSON</span>
+            </div>
+          </div>
+
+          <div class="note">
+            <strong>Privacy note:</strong> Please don’t send your full browsing history in the message.
+          </div>
+        </div>
+
+        <!-- Form card -->
+        <div class="card">
+          <h2>Send a message</h2>
+
+          <form id="contactForm" class="form" novalidate>
+            <div class="field">
+              <label for="name">Full name</label>
+              <input id="name" name="name" type="text" placeholder="Your name" required />
+              <small class="hint">This is just for the message.</small>
+            </div>
+
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="you@example.com" required />
+              <small class="hint">We’ll reply to this address.</small>
+            </div>
+
+            <div class="field">
+              <label for="topic">Topic</label>
+              <select id="topic" name="topic" required>
+                <option value="" selected disabled>Select one</option>
+                <option value="file">File format (CSV/JSON)</option>
+                <option value="results">Results / charts</option>
+                <option value="privacy">Privacy question</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="6" placeholder="Write your message..." required></textarea>
+              <small class="hint">Try to describe what happened in 2–3 lines.</small>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Send</button>
+
+            <p class="form-note muted" id="formNote" aria-live="polite"></p>
+          </form>
+        </div>
+
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Footer (links here) -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-grid">
+        <div>
+          <h4>Links</h4>
+          <ul class="footer-links">
+            <li><a href="home.html">Home</a></li>
+            <li><a href="analyze.html">Analyze</a></li>
+            <li><a href="privacy.html">Privacy</a></li>
+            <li><a href="terms.html">Terms</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Help</h4>
+          <ul class="footer-links">
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">© Graduation Project · Digital Mirror · Weam Mahjoub [2022230514] · 2026</div>
+    </div>
+  </footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>

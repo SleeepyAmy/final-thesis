@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Frequently asked questions about Digital Mirror — local analysis, file formats, privacy, and troubleshooting." />
+  <title>FAQ — Digital Mirror</title>
+
+  <link rel="stylesheet" href="css/common.css" />
+  <link rel="stylesheet" href="css/faq.css" />
+</head>
+
+<body>
+
+  <header id="header" class="site-header">
+    <div class="container">
+      <nav class="nav" aria-label="Main navigation">
+        <a class="brand" href="home.html" aria-label="Digital Mirror Home">
+          <span class="brand-mark" aria-hidden="true">DM</span>
+          <span class="brand-name">Digital Mirror</span>
+        </a>
+
+        <ul class="nav-links" aria-label="Primary navigation">
+          <li><a href="home.html">Home</a></li>
+          <li><a href="analyze.html">Analyze</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <button class="nav-toggle" type="button" aria-label="Toggle menu">☰</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page">
+    <div class="container">
+
+      <header class="page-head">
+        <h1>FAQ</h1>
+        <p class="muted">
+          Quick answers about how Digital Mirror works (local analysis, supported files, and common issues).
+        </p>
+      </header>
+
+      <!-- Categories (simple filter) -->
+      <div class="chips" role="tablist" aria-label="FAQ categories">
+        <button class="chip is-active" data-filter="all" type="button">All</button>
+        <button class="chip" data-filter="features" type="button">Features</button>
+        <button class="chip" data-filter="privacy" type="button">Privacy</button>
+        <button class="chip" data-filter="files" type="button">Files</button>
+        <button class="chip" data-filter="troubleshoot" type="button">Troubleshooting</button>
+      </div>
+
+      <!-- FAQ list -->
+      <section class="faq">
+
+        <article class="faq-item" data-cat="features">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>What does Digital Mirror analyze?</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a" hidden>
+            <p>
+              It reads your browsing history file (CSV/JSON) and shows a summary like:
+              top visited sites, category breakdown, time distribution, and weekly pattern.
+            </p>
+          </div>
+        </article>
+
+        <article class="faq-item" data-cat="privacy">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>Is my browsing history uploaded to a server?</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a" hidden>
+            <p>
+              No. The file is processed locally inside your browser. Digital Mirror does not upload your history to a server.
+              (You can also read the <a href="privacy.html">Privacy</a> page.)
+            </p>
+          </div>
+        </article>
+
+        <article class="faq-item" data-cat="files">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>Which file formats are supported?</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a" hidden>
+            <p>
+              CSV and JSON are supported. If your file has different column names, the results may be incomplete.
+            </p>
+          </div>
+        </article>
+
+        <article class="faq-item" data-cat="files">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>My CSV has commas inside titles — will it break?</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a" hidden>
+            <p>
+              It depends on how the CSV was exported. If values are wrapped with quotes, it should work.
+              If it still fails, try exporting again or use a JSON export if available.
+            </p>
+          </div>
+        </article>
+
+        <article class="faq-item" data-cat="features">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>How does the app categorize websites?</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a" hidden>
+            <p>
+              It uses a simple rule-based list (keywords/domains) to map sites into categories
+              like Education, Work, Entertainment, Social, and more.
+            </p>
+          </div>
+        </article>
+
+        <article class="faq-item" data-cat="troubleshoot">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>The charts are empty — what should I check?</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a" hidden>
+            <ul>
+              <li>Make sure the file actually contains URLs (url column / URL field).</li>
+              <li>Try a smaller file first to confirm everything works.</li>
+              <li>Open the browser console (F12) to see if there is a parsing error.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="faq-item" data-cat="troubleshoot">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>Which browsers work best?</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a" hidden>
+            <p>
+              Chrome and Edge are usually the smoothest. Firefox and Safari also work, but file formats can vary.
+            </p>
+          </div>
+        </article>
+
+        <article class="faq-item" data-cat="privacy">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>Can I remove sensitive data before analyzing?</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a" hidden>
+            <p>
+              Yes. You can edit the CSV/JSON and remove specific rows or titles before uploading.
+              Digital Mirror will analyze whatever you provide.
+            </p>
+          </div>
+        </article>
+
+      </section>
+
+      <section class="help-card">
+        <h2>Still need help?</h2>
+        <p class="muted">
+          If something looks wrong, contact us and describe what file you used (CSV/JSON) and what happened.
+        </p>
+        <a class="btn btn-primary help-cta" href="contact.html">Contact</a>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Footer (links live here) -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-grid">
+        <div>
+          <h4>Links</h4>
+          <ul class="footer-links">
+            <li><a href="home.html">Home</a></li>
+            <li><a href="analyze.html">Analyze</a></li>
+            <li><a href="privacy.html">Privacy</a></li>
+            <li><a href="terms.html">Terms</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Help</h4>
+          <ul class="footer-links">
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">© Graduation Project · Digital Mirror · Weam Mahjoub [2022230514] · 2026</div>
+    </div>
+  </footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/faq.js"></script>
+</body>
+</html>
